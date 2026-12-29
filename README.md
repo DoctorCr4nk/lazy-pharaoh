@@ -1,6 +1,6 @@
 # lazy-pharaoh
 
-`Laufband.py` startet **pausiert im Modus Walking**. Du kannst zwischen zwei Modi wechseln.
+`lazy-pharaoh.py` startet **pausiert im Modus Walking**. Du kannst zwischen zwei Modi wechseln.
 
 | Modus | Tastenfolge | Haltezeit pro Taste | Pause nach dem Loslassen |
 | --- | --- | --- | --- |
@@ -11,7 +11,7 @@
 
 ## Einmalig unter Windows einrichten
 
-1. Öffne im Datei-Explorer den Ordner, in dem `Laufband.py` liegt. Falls du das Projekt als ZIP-Datei heruntergeladen hast, entpacke sie zuerst über **Alle extrahieren**.
+1. Öffne im Datei-Explorer den Ordner, in dem `lazy-pharaoh.py` liegt. Falls du das Projekt als ZIP-Datei heruntergeladen hast, entpacke sie zuerst über **Alle extrahieren**.
 2. Klicke oben in die Adressleiste des Explorers, tippe `powershell` ein und drücke **Enter**. PowerShell öffnet sich direkt im richtigen Ordner.
 3. Kopiere den folgenden Befehl in PowerShell und drücke **Enter**, um zu prüfen, ob Python installiert ist.
 
@@ -34,7 +34,7 @@
 1. Öffne PowerShell im Projektordner wie oben beschrieben, falls das Fenster schon geschlossen ist. Starte das Skript mit diesem Befehl.
 
    ```powershell
-   py .\Laufband.py
+   py .\lazy-pharaoh.py
    ```
 
 2. Sobald in PowerShell **Steuerung** und die Tastenkombinationen erscheinen, ist das Skript bereit. Lass das Fenster geöffnet. Du kannst es minimieren.
@@ -61,11 +61,11 @@ Das Skript hält zunächst **A für 25 ms**, lässt los, wartet **360 ms** und h
 
 Du kannst die Zeiten in Swirl auch im pausierten Zustand ändern. Eine Änderung gilt ab der nächsten Haltezeit bzw. Pause. PowerShell zeigt nach jeder Änderung den aktuellen Stand an, zum Beispiel `[Status] GESTARTET | Swirl | Halten: 25 ms | Pause: 361 ms`.
 
-Die Werte bleiben beim Moduswechsel erhalten. Für dauerhafte Änderungen öffne `Laufband.py` im Texteditor und ändere oben die Zahlen bei `SWIRL_HOLD_MS` (Haltezeit) und `SWIRL_DELAY_MS` (Pause). Mit `HOLD_STEP_MS` und `DELAY_STEP_MS` legst du fest, um wie viele Millisekunden sich die Werte pro Tastendruck ändern. Speichere die Datei und starte das Skript neu. Eine erneute Installation ist nicht nötig.
+Die Werte bleiben beim Moduswechsel erhalten. Für dauerhafte Änderungen öffne `lazy-pharaoh.py` im Texteditor und ändere oben die Zahlen bei `SWIRL_HOLD_MS` (Haltezeit) und `SWIRL_DELAY_MS` (Pause). Mit `HOLD_STEP_MS` und `DELAY_STEP_MS` legst du fest, um wie viele Millisekunden sich die Werte pro Tastendruck ändern. Speichere die Datei und starte das Skript neu. Eine erneute Installation ist nicht nötig.
 
 ## Wenn etwas nicht klappt
 
 - **Zum Ausprobieren ohne Spiel** öffne eine leere Datei im Windows-Editor. Drücke **Strg + Alt + K** und kurz darauf noch einmal dieselbe Kombination. Du solltest eine Folge wie `wswsws` sehen, die nach dem zweiten Tastendruck aufhört.
 - **Bei `No module named 'pynput'`** wiederhole Schritt 4. Verwende für Installation und Start denselben Befehl (`py` oder `python`).
-- **Bei `can't open file`** prüfe, ob du PowerShell in dem Ordner geöffnet hast, in dem du `Laufband.py` siehst.
+- **Bei `can't open file`** prüfe, ob du PowerShell in dem Ordner geöffnet hast, in dem du `lazy-pharaoh.py` siehst.
 - **Falls die Tastenkombination zum Beenden nicht reagiert**, wechsle zum PowerShell-Fenster und drücke **Strg + C**.
